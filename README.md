@@ -1,6 +1,6 @@
 # ContactEase | Python address book
 
-[View notebook](contactease.ipynb) · [Open in Colab](https://colab.research.google.com/github/malleo98/contactease-python/blob/main/contactease.ipynb)
+[View notebook](contactease.ipynb) · [Open in Colab](https://colab.research.google.com/github/matteocasella98/contactease-python/blob/main/contactease.ipynb)
 
 A menu-driven address book with JSON persistence. The Italian interface supports adding, editing, finding, deleting and listing contacts. The program uses only the Python standard library.
 
